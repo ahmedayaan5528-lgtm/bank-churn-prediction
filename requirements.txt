@@ -1,9 +1,6 @@
-numpy
+streamlit
 pandas
-matplotlib
-seaborn
+numpy
 scikit-learn
 xgboost
-shap
 joblib
-jupyter
